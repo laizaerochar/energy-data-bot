@@ -17,6 +17,16 @@ data/input/   →   Extractor   →   Processor   →   Reporter   →   reports
 (CSV/XLSX)       (lê e valida)   (calcula)       (PDF + gráfico)
 ```
 
+## Exemplo de Entrada
+
+Coloque arquivos `.csv` ou `.xlsx` na pasta `data/input/` com as seguintes colunas:
+
+| tempo | geracao | consumo |
+|-------|---------|---------|
+| 08:00 | 1.2     | 2.0     |
+| 10:00 | 4.8     | 3.0     |
+| 12:00 | 7.5     | 4.0     |
+
 ## Como rodar
 
 ```bash
