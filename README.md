@@ -1,8 +1,7 @@
 # Energy Data Bot — Automação de Relatórios de Geração e Custo
 
 ## Sobre o Projeto
-
-Este projeto nasceu do meu processo de aprendizado em **RPA (Automação de Processos Robóticos) com Python**. Queria ir além dos tutoriais e construir algo mais próximo de um caso real — então simulei um problema comum em operação de microrredes de energia, nesse cenário: um operador recebe diariamente arquivos CSV e Excel de diferentes fontes (geração solar, consumo, custos). Hoje ele faz isso manualmente — abre arquivo por arquivo, copia dados, calcula métricas. Esse bot automatiza esse fluxo completo.
+Este projeto foi pensado para demonstrar como fluxos de automação podem ser construídos em Python puro, simulando o tipo de lógica normalmente implementada em ferramentas visuais de RPA como Automation Anywhere, representando assim meu processo de aprendizado em **RPA (Automação de Processos Robóticos) com Python**. Queria ir além dos tutoriais e construir algo mais próximo de um caso real — então simulei um problema comum em operação de microrredes de energia, nesse cenário: um operador recebe diariamente arquivos CSV e Excel de diferentes fontes (geração solar, consumo, custos). Hoje ele faz isso manualmente — abre arquivo por arquivo, copia dados, calcula métricas. Esse bot automatiza esse fluxo completo.
 
 ## O que eu aprendi
 
