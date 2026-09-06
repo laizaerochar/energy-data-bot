@@ -33,3 +33,5 @@ Coloque arquivos `.csv` ou `.xlsx` na pasta `data/input/` com as seguintes colun
 pip install -r requirements.txt
 python main.py
 ```
+## mais informações sobre o projeto
+laizaerocha@gmail.com 
